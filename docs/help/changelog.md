@@ -7,6 +7,43 @@ project uses git-height–based versioning (clean `0.1.x` releases on `main`).
 
 [Back to Help index](index.md)
 
+## [0.1.102] — 2026-11-29
+
+More responsive ally exploration and town screens, paid cursed guild changes,
+and fixes for restored equipment and saved-room chest targeting.
+
+### Changed
+- Generated ally snapshots no longer repeatedly copy the shared dungeon map
+  and encounters. Unchanged town ally maintenance avoids repeated equipment
+  scans while preserving healing and progression updates.
+- Store transaction validation avoids unused full-world copies; actual save
+  checkpoints still capture the complete current world. Town HP and Hall of
+  Fame calculations do less repeated lookup work without changing their rules.
+- The Store reuses matching item rows and refreshes their current prices,
+  inventory indices and usability. Bank item images and Tavern spell images
+  load only as they become visible, retaining row sizes, identification
+  disclosure, touch scrolling and gamepad navigation.
+- Re-Acquaint and new-guild joins permit cursed equipment by charging the bank
+  the Store's uncurse price for every equipped cursed item. Insufficient funds
+  or mandatory-removal storage capacity block the change before payment.
+  Payment permits removal but does not clear the item's curse.
+- Outgoing guild loadouts remember cursed normal equipment. Saved and current
+  cursed choices are marked **CURSED** and start unchecked in the restore
+  chooser, including saved items already worn. The guild-switch payment also
+  covers removing eligible cursed gear in the immediately following restore.
+
+### Fixed
+- Accepted loadout restoration banks displaced normal equipment, including
+  items automatically unequipped by the guild switch, whenever bank space is
+  available. Inventory remains the fallback when bank space is unavailable;
+  detached miscellaneous attachments stay in inventory.
+- All unequipped inventory items appear in the Store, including crests and
+  other unsellable items. Items that cannot be sold remain protected.
+- Hotbar chest spells target the current room's restored chest even when
+  transient chest references are missing or unrelated, or an old combat view
+  has already finished. This fixes matching cases where a visible abandoned
+  chest reported no chest when casting Charm of Opening.
+
 ## [0.1.98] — 2026-11-27
 
 Full-price Store returns, Seer boosts for every paid consultation, and faithful
