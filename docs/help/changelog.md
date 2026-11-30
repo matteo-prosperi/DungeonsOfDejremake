@@ -7,6 +7,22 @@ project uses git-height–based versioning (clean `0.1.x` releases on `main`).
 
 [Back to Help index](index.md)
 
+## [0.1.103] — 2026-11-29
+
+Bounded dungeon log work to avoid movement refresh costs growing with the
+length of a play session. Android verification of the reported intermittent
+movement delays is pending.
+
+### Changed
+- Normal play retains only the newest 30 raw events needed by the dungeon log.
+  Every event still reaches live listeners; tests and explicitly enabled
+  diagnostic file logging retain the full history.
+
+### Fixed
+- Dungeon log refreshes copy only the displayed event window instead of
+  deep-copying the entire session history before discarding older entries.
+  Display clipping, message grouping and combat formatting are unchanged.
+
 ## [0.1.102] — 2026-11-29
 
 More responsive ally exploration and town screens, paid cursed guild changes,
