@@ -7,6 +7,29 @@ project uses git-height–based versioning (clean `0.1.x` releases on `main`).
 
 [Back to Help index](index.md)
 
+## [0.1.104] — 2026-11-30
+
+Moved expensive cloud-save preparation off the gameplay thread to reduce
+intermittent movement hitches after entering the dungeon. Android performance
+verification of this change is pending.
+
+### Changed
+- Cloud save reads, JSON processing, validation, hashing, compression, upload
+  payload preparation and revision-state writes now run on workers. Network
+  transfers use threaded requests.
+- Local checkpoint capture avoids a redundant copy of shared world state.
+  Live-state snapshots and synchronization decisions remain on the main thread;
+  downloaded-save installation remains a main-menu-only operation.
+- Cloud publication waits for local checkpoints without blocking gameplay.
+  Checkpoint coalescing, conflict checks, transactional saves and pause/quit
+  durability are preserved; local saving does not wait for cloud uploads.
+
+### Fixed
+- Cloud capture, save installation and transaction recovery share the local
+  writer's I/O lock, preventing overlapping recovery or partial save reads.
+- A failed pending checkpoint reports a cloud-sync error instead of leaving
+  synchronization waiting indefinitely.
+
 ## [0.1.103] — 2026-11-29
 
 Bounded dungeon log work to avoid movement refresh costs growing with the
