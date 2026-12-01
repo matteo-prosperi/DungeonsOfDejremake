@@ -7,7 +7,7 @@ project uses git-height–based versioning (clean `0.1.x` releases on `main`).
 
 [Back to Help index](index.md)
 
-## [0.1.104] — 2026-11-30
+## [0.1.105] — 2026-11-30
 
 Moved expensive cloud-save preparation off the gameplay thread to reduce
 intermittent movement hitches after entering the dungeon. Android performance
