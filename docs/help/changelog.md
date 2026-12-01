@@ -7,6 +7,39 @@ project uses git-height–based versioning (clean `0.1.x` releases on `main`).
 
 [Back to Help index](index.md)
 
+## [0.1.106] — 2026-12-01
+
+Sequential combat presentation, optional Fast Combat, and restored monster
+attack opportunities when entering hostile rooms.
+
+### Added
+- **Fast combat** in Settings, off by default. It removes presentation pauses
+  and plays at most one sound per character with their companions, and per
+  monster group, each round. Combat rules and the one-second tick are unchanged.
+
+### Changed
+- Normal combat displays individual weapon swings and monster-group results
+  with 250 ms before and after each. Humans and hired allies use equal pacing;
+  each character's companions act after their owner, before the next character.
+- Ordinary combat rounds retain the timer's cadence instead of adding a fresh
+  one-second wait after every round. Busy timer callbacks do not overlap rounds.
+
+### Fixed
+- Entering a hostile room runs the original per-group DEX-based monster attack
+  check before further movement. Rapidly switching rooms can no longer
+  continually defer all monster attacks by resetting the combat timer.
+- Touch, keyboard and controller movement stays queued through the final
+  attack pause and replays in order after the current round. Entering another
+  hostile room pauses remaining queued movement for its arrival check.
+- Co-op arrivals join an existing shared fight without resetting live party
+  state, queued actions, companion HP or XP tracking. Stationary partners and
+  forced followers do not receive duplicate arrival checks.
+- Paralyzed characters retain the defense bonus from a committed Defend action.
+
+### Known limitations
+- Some conditional spell, companion-special and monster-special presentation
+  pauses remain batched rather than individually paced.
+
 ## [0.1.105] — 2026-11-30
 
 Moved expensive cloud-save preparation off the gameplay thread to reduce
