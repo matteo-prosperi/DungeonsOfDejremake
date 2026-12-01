@@ -7,7 +7,7 @@ project uses git-height–based versioning (clean `0.1.x` releases on `main`).
 
 [Back to Help index](index.md)
 
-## [0.1.106] — 2026-12-01
+## [0.1.107] — 2026-12-01
 
 Sequential combat presentation, optional Fast Combat, and restored monster
 attack opportunities when entering hostile rooms.
