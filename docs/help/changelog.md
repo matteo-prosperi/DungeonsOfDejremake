@@ -7,7 +7,7 @@ project uses git-height–based versioning (clean `0.1.x` releases on `main`).
 
 [Back to Help index](index.md)
 
-## [0.1.114] — 2026-12-04
+## [0.1.115] — 2026-12-04
 
 A consistent Ironbound interface, Field Journal details, handwritten headings,
 improved Library maps and more usable touch scrolling.
@@ -41,6 +41,8 @@ improved Library maps and more usable touch scrolling.
 - Larger headings no longer clip the final attribute rows or status numbers.
   Spell-picker SP counters remain standard-font text, and level-up confirmation
   buttons remain onscreen when a quest is assigned.
+- Touch dungeon columns retain full-size encounter portraits and chest clearance
+  with the larger character headings.
 - Native dialog headings use the intended readable size. The inline Town
   character selector dismisses correctly on an immediate outside click.
 - Item discovery locations survive sales and identification; legacy town
