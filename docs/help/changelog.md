@@ -7,6 +7,47 @@ project uses git-height–based versioning (clean `0.1.x` releases on `main`).
 
 [Back to Help index](index.md)
 
+## [0.1.114] — 2026-12-04
+
+A consistent Ironbound interface, Field Journal details, handwritten headings,
+improved Library maps and more usable touch scrolling.
+
+### Added
+- **Ironbound Dungeon** styling across shared panels, buttons, dialogs and
+  controls, with restrained iron/brass frames and individually framed Town
+  buildings.
+- Per-level Library maps of past monster encounters, and explored-map previews
+  for monster locations found by the Seer.
+
+### Changed
+- **Field Journal** formatting across Character tabs, Guild details, Tavern
+  allies and item/companion details in the Store, Bank, Confinement and co-op
+  Exchange. Identification, values, semantic colors and action controls are
+  preserved.
+- Handwritten screen, section, identity and dialog headings, building captions
+  and selected narrative accents. Buttons, tabs, dense lists and numeric/status
+  text keep their standard font. Town and Char-tab player names are larger.
+- Tavern names sit beside their portraits; guild/level summaries appear below
+  them, followed by sex, race and alignment.
+- Touch/Mobile scrollbars widen to 48px only when content exceeds three visible
+  pages on that axis. Short details and horizontal Tavern content keep compact
+  scrollbars; brown reading surfaces use matching scrollbar colors.
+- Cold Store entry preloads resources through coordinated scene loading.
+  Service panes use consistent frames and smaller unnecessary margins.
+
+### Fixed
+- Tavern scrollbars no longer overlap card content. Store, Bank and Confinement
+  scrollbars sit flush with their pane edges.
+- Larger headings no longer clip the final attribute rows or status numbers.
+  Spell-picker SP counters remain standard-font text, and level-up confirmation
+  buttons remain onscreen when a quest is assigned.
+- Native dialog headings use the intended readable size. The inline Town
+  character selector dismisses correctly on an immediate outside click.
+- Item discovery locations survive sales and identification; legacy town
+  discovery records display safely.
+- Paid curse separation fully identifies the detached item and updates Library
+  knowledge, preserving the correct zero sale value of inherently cursed items.
+
 ## [0.1.107] — 2026-12-01
 
 Sequential combat presentation, optional Fast Combat, and restored monster
