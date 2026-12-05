@@ -7,7 +7,7 @@ project uses git-height–based versioning (clean `0.1.x` releases on `main`).
 
 [Back to Help index](index.md)
 
-## [0.1.117] — 2026-12-04
+## [0.1.118] — 2026-12-04
 
 A consistent Ironbound interface, Field Journal details, handwritten headings,
 improved Library maps and more usable touch scrolling.
