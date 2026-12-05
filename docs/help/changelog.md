@@ -7,7 +7,7 @@ project uses git-height–based versioning (clean `0.1.x` releases on `main`).
 
 [Back to Help index](index.md)
 
-## [0.1.115] — 2026-12-04
+## [0.1.116] — 2026-12-04
 
 A consistent Ironbound interface, Field Journal details, handwritten headings,
 improved Library maps and more usable touch scrolling.
@@ -34,6 +34,8 @@ improved Library maps and more usable touch scrolling.
   scrollbars; brown reading surfaces use matching scrollbar colors.
 - Cold Store entry preloads resources through coordinated scene loading.
   Service panes use consistent frames and smaller unnecessary margins.
+- Journal tables render faster, and large-world checkpoints reuse verified
+  byte decoding and parsing without changing saved data, validation or recovery.
 
 ### Fixed
 - Tavern scrollbars no longer overlap card content. Store, Bank and Confinement
