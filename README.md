@@ -26,8 +26,8 @@ This project is a deliberate experiment in solo, AI-driven game development:
 - **One-person project.** Designed, built, and maintained by a single developer.
 - **100% "vibe coded."** The entire codebase was written conversationally with an
   AI coding agent — describing intent and iterating, rather than hand-typing the
-  implementation. Every gameplay rule is still held to the original game as the
-  source of truth, with a strict test suite and a faithfulness rule behind it.
+  implementation. The original is the reference for faithful mechanics, with
+  intentional design changes and a strict test suite.
 - **All assets are AI-generated.** Every piece of art (monsters, character
   portraits, items, spells, towns, UI) plus the music and sound effects shipped
   with the game are original, AI-generated replacements. **No original-game art,
@@ -39,17 +39,17 @@ This project is a deliberate experiment in solo, AI-driven game development:
 
 <p align="center">
   <img src="media/screenshots/town.png" width="80%"><br>
-  <em>The town hub — guilds, shops, and services, with your hero's portrait and stats.</em>
+  <em>The town hub, with Il Praio's character portrait, party status, and town services.</em>
 </p>
 
 <table>
   <tr>
-    <td align="center" width="50%"><img src="media/screenshots/dungeon.png" width="100%"><br><em>Exploring the dungeon and facing an encounter.</em></td>
-    <td align="center" width="50%"><img src="media/screenshots/character_spells.png" width="100%"><br><em>The character sheet — inventory, equipment, and spellbook.</em></td>
+    <td align="center" width="50%"><img src="media/screenshots/dungeon.png" width="100%"><br><em>A Level 3 fight against four monster groups, with an ally casting an offensive spell.</em></td>
+    <td align="center" width="50%"><img src="media/screenshots/character_spells.png" width="100%"><br><em>The character sheet — party, inventory, equipment, spellbook, and automatic-buff controls.</em></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><img src="media/screenshots/tavern.png" width="100%"><br><em>Recruiting AI-driven allies at the tavern.</em></td>
-    <td align="center" width="50%"><img src="media/screenshots/general_store.png" width="100%"><br><em>Buying and selling at the general store.</em></td>
+    <td align="center" width="50%"><img src="media/screenshots/tavern.png" width="100%"><br><em>Comparing generated adventurers with a current AI ally at the Tavern.</em></td>
+    <td align="center" width="50%"><img src="media/screenshots/general_store.png" width="100%"><br><em>Reviewing a selected Cutlass and its item details in the General Store.</em></td>
   </tr>
 </table>
 
@@ -116,8 +116,8 @@ character's look evolves as they grow in power.
 
 ## What this remake changes
 
-The remake stays faithful to the original's formulas and content, but
-modernizes the structure of play:
+The remake preserves much of the original's content and core mechanics, while
+deliberately changing some rules and modernizing the structure of play:
 
 - **Single-player _or_ local couch co-op.** Play solo, or pair two independent
   characters in a local two-player session on one machine — each player drives
@@ -127,22 +127,32 @@ modernizes the structure of play:
   eligible saved characters at the [Tavern](docs/help/tavern.md). Solo parties
   support **three character allies and eight monster companions**; each co-op
   player has **one ally and four monster slots**.
-- **One controlled character at a time.** Switch control between eligible saved
-  party members in town or the dungeon. The outgoing character becomes an AI
-  ally; each real character keeps their own progression, gear, inventory, and
+- **One controlled character per player.** Switch control between eligible
+  saved party members in town or the dungeon. The outgoing character becomes an
+  AI ally; each real character keeps their own progression, gear, inventory, and
   bank. Town [Exchange](docs/help/character-sheet.md#town-exchange) supports
   items and bank gold between those characters.
 - **No aging.** The original's aging mechanic — and the death risk it carried —
-  is removed entirely.
+  is removed. Some age-related effects are repurposed; for example, Sanctuary
+  can consume carried gold and unequipped items instead of aging the caster.
 - **Gold is auto-banked.** Your gold is deposited safely on entering town, so you
   never carry it (or risk losing it) into the dungeon.
-- **Death sends you back to town.** No corpse to recover and no morgue trip — you
-  respawn in town and carry on.
+- **Death and revival.** In solo play, the controlled hero respawns in town.
+  In co-op, a fallen hero may be revived in the dungeon or raised on returning
+  to town; if both heroes fall, both return to town. Penalties still apply.
 - **Configurable stat-drain recovery.** By default, drained stats are restored
   in town for a fee. The optional **Don't restore drained stats in town**
   setting keeps that drain until you recover the points with stat-boosting items
   or turn the setting off and return to town.
 - **Guild quests are flexible.** Quests can be completed with any guild active.
+- **Combat and progression differ.** Maximum HP is deterministic rather than
+  rolled on level-up, player melee accounts for monster defense, and
+  character-cast healing and cures use the highest applicable teaching-guild
+  spell level. See the [Dungeon](docs/help/dungeon.md) and
+  [Guild Hall](docs/help/guild-hall.md) guides.
+- **The Seer influences encounters.** An accepted consultation can boost the
+  odds of a chosen monster or item, even if the reading finds no location.
+  See the [Seer](docs/help/seer.md).
 - **Reimagined presentation.** A 2D top-down map with paperdoll monster art,
   rather than the original's 3D first-person corridors.
 - **Full controller & touch support.** Gamepad focus navigation with a radial
@@ -157,8 +167,8 @@ modernizes the structure of play:
 
 The released builds ship **no original game content** — no maps, items,
 monsters, spells, artwork, or audio from the original game. Instead, on first
-launch the game asks you to point it at your **own copy** of the original Mordor
-installer, and it extracts the data it needs locally on your device.
+launch the game asks for an archive or installed folder from your **own copy**
+of Mordor, and extracts the data it needs locally on your device.
 
 For convenience, the freely redistributable **shareware** distribution of the
 original game is included in this repository at
@@ -177,9 +187,9 @@ by this project in extracted or transformed form.
 ## Getting started
 
 1. Download the build for your platform from the [Releases](../../releases) page.
-2. Launch it. On first run, the **Set Up Your Game Data** screen lets you import
-   from a `.ZIP` (such as the bundled shareware) or a loose `MORDOR.WIP`, by
-   picking a local file/folder or by entering a download URL.
+2. Launch it. On first run, **Set Up Your Game Data** accepts a `.ZIP` or
+   `MORDOR.WIP` archive, an installed game folder, or an archive download URL.
+   It does not read an installer `.EXE` directly.
 3. (Optional) You may also extract the original sound effects and/or monster
    artwork from your own copy to use in place of the bundled replacements. This
    can be toggled any time later from **Settings → Manage Original Assets…**.

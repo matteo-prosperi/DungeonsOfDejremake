@@ -115,6 +115,17 @@ Individual non-buff spell switches further restrict automatic use. Manual-only
 spells stay visible without a misleading automation switch. AI allies do not
 initiate item spells.
 
+Outside active hostile combat, allies can automatically revive, cure, heal, and
+maintain bindings when useful and permitted. **Healing / cures** gates support
+for others; **Charm** gates binding maintenance. Support can run after victory,
+in a safe cell, or on an ailment tick.
+
+After victory, an eligible ally may use an enabled **Charm of Opening** before
+physical opening is considered. An ally with **Thieving** may then automatically
+open/disarm an unlocked chest if they are the party's best eligible opener; if a
+human wins that comparison, the chest is left for that player. The charm caster
+need not be the opener.
+
 Inspection is organized as **Equipment**, **AI behavior**, **Spells**, then
 **Stats**. Spell rows place permission/mode before the aligned SP cost.
 Stats includes combat/guild information, **Attributes**, multiline **Status**,

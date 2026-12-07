@@ -63,9 +63,11 @@ normal exit flush. See [saving and checkpoints](settings.md#saving-and-checkpoin
   deposited safely. You never carry banked gold into the dungeon, and shops simply
   spend from your banked balance. Gold found during a run is carried until you
   return to town.
-- **Death brings you back here.** If you fall in the dungeon you respawn in town —
-  there's no body to recover and no morgue visit. (Some penalties still apply; see
-  [The Dungeon](dungeon.md).)
+- **Death brings you back here.** In solo play, if you fall in the dungeon you
+  respawn in town — there's no body to recover and no morgue visit. In co-op, a
+  survivor can continue and revive a fallen hero, or return to town; if both
+  heroes fall, both return here. (Some penalties still apply; see
+  [The Dungeon](dungeon.md) and [Couch Co-op](coop.md).)
 - **Configurable drain recovery.** By default, stats sapped by monsters are
   restored when you re-enter town, for a price; your guild covers any shortfall.
   Enabling **Don't restore drained stats in town** keeps that drain through town

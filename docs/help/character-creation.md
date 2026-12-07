@@ -46,12 +46,13 @@ over time, so you don't have to decide everything now.
 
 ## Differences from the original
 
-- **One controlled hero at a time.** Create characters separately, then recruit
+- **One controlled hero per player.** Create characters separately, then recruit
   eligible saved characters at the [Tavern](tavern.md) and switch control within
-  your party. Each keeps their own progression and possessions. Character allies
-  use separate slots from purchased, friendly, or charmed monster companions:
-  solo allows three allies/eight monster slots, while each co-op player has
-  one ally/four monster slots.
+  your party. Each player controls one hero at a time; in co-op, two players
+  control one hero each. Every saved character keeps their own progression and
+  possessions. Character allies use separate slots from purchased, friendly, or
+  charmed monster companions: solo allows three allies/eight monster slots, while
+  each co-op player has one ally/four monster slots.
 - **A starter kit.** New-game characters begin with a small set of
   basic equipment to get going.
 

@@ -54,9 +54,12 @@ monster slots, and grants no extra combat turn.
 
 ### AI, rewards, and recovery
 
-- While AI-controlled, allies attack, defend, cast learned spells, and support
-  the party using their [behavior and spell permissions](character-sheet.md#ally-ai-and-inspection).
-  They do not initiate item spells or use up consumables for you.
+- While AI-controlled, allies attack, defend, cast legal learned spells, and
+  support the party using their [behavior and spell permissions](character-sheet.md#ally-ai-and-inspection).
+  Outside active hostile combat, they can automatically revive, cure, heal, or
+  maintain bindings when useful and permitted. After victory, they may also unlock
+  and open/disarm a chest if their skills, spell permissions, and party-opening
+  rules allow it. They do not initiate item spells or use up consumables for you.
 - **Dungeon gold** is shared among the real characters participating in that
   encounter. Each receives their own carried share, banked on returning to town;
   generated adventurers' shares are expenses instead. A party in a separate
@@ -89,7 +92,8 @@ monster slots, and grants no extra combat turn.
 - **Separate character and monster rosters.** Character allies do not consume
   monster slots. Solo's three allies/eight monsters and co-op's one ally/four
   monsters per player use the mode-dependent limits above.
-- **Live control switching.** Play one real character at a time while the others
-  use AI, retaining their own progression and possessions.
+- **Live control switching.** Each player controls one real character at a time;
+  other eligible real characters can use AI while retaining their own progression
+  and possessions.
 
 [Back to Help index](index.md)

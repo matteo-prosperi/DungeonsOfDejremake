@@ -43,6 +43,10 @@ You can adjust:
 
 ### Gameplay options
 
+- **Fast combat.** Off by default. Skips combat presentation pauses without
+  changing the one-second combat tick. Each round plays at most one sound per
+  character-and-companions group and one per monster group.
+
 - **Indestructible equipped items.** Exclude worn items from destruction by
   monsters, quicksand, and slime traps. Backpack items remain vulnerable and
   become more likely targets. This is not blanket protection against theft or
@@ -59,6 +63,10 @@ You can adjust:
   option off.
 
 ### Controls at a glance
+
+In the dungeon, W/S/A/D and the arrow keys are keyboard movement controls.
+Movement mode changes how they, the gamepad D-pad, and on-screen direction
+controls map to movement.
 
 The game supports keyboard + mouse, **gamepad**, and **touch**:
 
@@ -101,7 +109,13 @@ Read the conflict details before choosing which version to keep.
 Cloud sync is **opt-in**, not a requirement for saving or playing. Local saves
 remain usable offline, and turning cloud sync off leaves them intact.
 
+The Cloud Saves screen also offers **Sign Out** and **Delete Cloud Data**;
+deleting cloud data leaves local saves intact.
+
 ## Differences from the original
+
+- **Checkpoint saving stays enabled.** Unlike the original's No Autosave option,
+  this remake has no setting to turn automatic checkpoint saving off.
 
 - **Full controller and touch support.** These are remake additions — the original
   was a mouse-and-keyboard Windows game. The remake adds complete gamepad focus

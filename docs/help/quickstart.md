@@ -18,8 +18,8 @@ original game. You can point it at:
 If you own the full retail game, point the importer at your own copy to unlock
 all 15 dungeon levels. You can re-run this later, and optionally pull in the
 original sound effects or monster art, from **Settings → Manage Original
-Assets…**. I myself prefer the original sound effects to the bundled
-AI-generated replacements, so importing the original SFX is recommended.
+Assets…**. The original sound effects and monster art are optional; the
+bundled replacements remain available if you do not import them.
 
 ## 2. Create your hero
 
@@ -80,19 +80,19 @@ Click or tap your **name/stats card** in the dungeon to open your character
 sheet; **RB / R1** opens it on a gamepad. In solo play, character allies appear
 at the top right and monster companions at the bottom left.
 
-If you die, don't panic: you **respawn back in town**. There's no corpse to
-recover and no morgue run — you just pick up where you left off (minus some
-penalties). This makes early exploration much more forgiving than the original.
+In solo play, if your controlled hero dies, you **respawn back in town** rather
+than recovering a corpse from the morgue. Penalties still apply. In co-op, a
+survivor can revive a fallen hero or return to town; see [Couch Co-op](coop.md).
 
 ## 5. Leveling up — and the new "best route"
 
 Return to your [Guild Hall](guild-hall.md) to spend experience and gain levels.
 Each level makes you tougher and, in the right conditions, raises your maximum HP.
 
-**Important change from the original:** in the 1995 game, your max HP was built up
-by a *random roll every time you gained a level*, and those rolls depended on the
-exact order in which you leveled your guilds — so veterans carefully sequenced
-their guilds (and sometimes save-scummed the rolls) to squeeze out more HP.
+**Important change from the original:** in the 1995 game, your max HP was built
+up with *random rolls on qualifying level-ups*, and the result depended on the
+order in which you leveled your guilds — so veterans carefully sequenced their
+guilds (and sometimes save-scummed the rolls) to squeeze out more HP.
 
 In this remake, **max HP is a deterministic value computed from your CON and your
 guild levels**. The order you level in no longer changes your HP, and there are no
@@ -100,12 +100,10 @@ HP rolls to re-run. The practical upshot:
 
 - You can't "game" guild order for extra HP — pick guilds for their abilities, not
   to manipulate HP rolls.
-- A high **CON** is the single biggest lever on your HP. Because max HP is
-  recomputed from your *current* CON, raising your **base** CON (with tomes or
-  stat potions) retroactively scales up your whole HP total — it doesn't matter
-  whether you do it before or after grinding levels. Note that only permanent
-  base-CON gains count; CON from equipped gear boosts your other stats but does
-  **not** raise max HP.
+- **Natural CON** (base CON minus current drain) above 16 can add HP for
+  qualifying guild levels. Raising base CON with tomes or stat potions
+  recalculates those gains whether you do it before or after leveling, subject
+  to the HP cap. CON from equipped gear does **not** raise max HP.
 - Plan your guild path around the powers you want (melee, casting, thieving),
   knowing your HP will land at the same place regardless of sequence.
 

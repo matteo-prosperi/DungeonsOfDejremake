@@ -21,11 +21,15 @@ your hero is a blend of every guild they've joined.
 - Only your single best guild contributes to your attack/defense at a time.
 - Some guilds are alignment-locked (for example, Paladins must be Good, Villains
   Evil, Thieves and Healers Neutral).
+- Use **Re-Acquaint** to make a joined guild active. Switching remembers the
+  outgoing equipment and may offer to restore the new guild's saved loadout
+  from items you still own. Changing guilds while wearing cursed items requires
+  a bank-funded removal fee; payment does not remove the curse itself.
 
 A quick sense of the roster: **Warrior** is the best pure fighter and HP guild;
 **Ninja** adds extra attacks; **Thief**/**Scavenger** excel at traps and locks;
-**Mage**, **Sorcerer**, and **Wizard** are the casters; **Healer** is the only
-truly effective healing guild; **Seeker** focuses on exploration and navigation;
+**Mage**, **Sorcerer**, and **Wizard** are the casters; **Healer** specializes in
+healing; **Seeker** focuses on exploration and navigation;
 the **Nomad** levels fastest and is a great early base.
 
 ### Leveling up
@@ -59,34 +63,38 @@ your **CON** and your **guild levels**. The rules of thumb:
   has reached that tier and uses the best expected HP gain for that tier. Tiers
   above a guild's HP cap use that guild's minimum HP gain.
 - A high **CON** adds bonus HP per qualifying level (the bonus grows the further
-  CON is above 16), so CON is by far the biggest lever on your total HP. Only your
-  natural CON (**base minus current drain**) counts here — raise base CON with
-  tomes or stat potions; CON from equipped gear does **not** increase max HP.
+  CON is above 16). Only your natural CON (**base minus current drain**) counts
+  here — raise base CON with tomes or stat potions; CON from equipped gear does
+  **not** increase max HP.
   Drain normally clears on town return, unless the
   [persistent-drain setting](settings.md#gameplay-options) is enabled.
 
 Because the total is computed from your current `(CON, guild levels)` state, **the
 order in which you leveled doesn't matter, and there are no HP rolls.** This
 changes the optimal strategy compared to the original (see below): keep your base
-CON high — raising it later scales your whole HP total just as well as raising it
-early — and pick guilds for their powers, not to manipulate HP.
+CON high — raising it later recalculates qualifying HP gains just as it would
+have earlier — and pick guilds for their powers, not to manipulate HP.
 
 ## Differences from the original
 
 - **HP is deterministic — the optimal leveling route changed.** In the 1995 game,
-  HP was built up by a *random roll on every level-up*, and the result depended on
-  the exact order you leveled your guilds. Players exploited this by sequencing
-  guilds carefully (and re-rolling) to maximize HP. Here, your max HP is computed
-  directly from your CON and guild levels, so:
+  HP was built up with *random rolls on qualifying level-ups*, and the result
+  depended on the exact order you leveled your guilds. Players exploited this by
+  sequencing guilds carefully (and re-rolling) to maximize HP. Here, your max HP
+  is computed directly from your CON and guild levels, so:
   - level order no longer affects your HP total,
   - there are no HP rolls to re-roll or save-scum,
   - the winning play is to **keep your base CON high** (via tomes and stat
     potions — equipped CON gear doesn't count toward HP) and choose guilds for
-    their abilities. Raising CON at any point retroactively scales your whole HP
-    total, since every HP change — creation, each level-up, and quest forfeit —
-    recomputes to the same correct value for your current CON and guild levels.
+    their abilities. Raising CON at any point recalculates the gains for
+    qualifying levels, subject to the maximum HP cap.
+- **Healing and cure strength.** For character-cast healing and cures, the
+  remake uses the highest spell level among guilds that teach the spell. The
+  original used the active guild's spell level for these effects.
 - **Quests are guild-flexible.** You can complete a guild's quest while any guild
   is active.
+- **Saved guild loadouts.** Unlike the original, switching guilds remembers
+  equipment and offers paid removal of worn cursed items.
 - **Retire Character.** The Guild Hall offers a convenience option to retire a
   character.
 

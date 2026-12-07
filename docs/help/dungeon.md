@@ -45,8 +45,8 @@ and getting back out alive.
 ### Combat
 
 Fights happen in real-time rounds, driven by a combat timer that ticks about once
-per second. Each round your hero and character allies act once, with monster
-companions taking their own sub-turns. Your hero's options:
+per second. Each player-controlled hero and each AI character ally acts once per
+round, with monster companions taking their own sub-turns. Your hero's options:
 
 - **Attack** — swing your equipped weapon(s) at a monster group. You get a base
   number of swings from your active guild plus extra swings from your weapons; if a
@@ -116,11 +116,12 @@ being silently discarded.
 - **Top-down, not first-person.** The original was a 3D first-person corridor
   crawler. This remake presents the dungeon as a 2D top-down grid with fog-of-war
   and paperdoll monster art.
-- **Death sends you back to town.** Instead of leaving a corpse to recover via a
-  morgue, falling in the dungeon respawns you in town. An ordinary death is
-  forgiving (you're always raised), though some penalties apply. Walking or
-  teleporting **into solid rock** is the dangerous exception and can permanently
-  cost you stats — so use the teleport tools carefully.
+- **Death and revival.** In solo play, the controlled hero respawns in town
+  instead of leaving a corpse for the morgue. An ordinary death is forgiving
+  (you're always raised), though some penalties apply. In co-op, a surviving
+  player can continue and revive a fallen hero; see [Couch Co-op](coop.md).
+  Walking or teleporting **into solid rock** is the dangerous exception and can
+  permanently cost you stats — so use the teleport tools carefully.
 - **Banked gold is safe.** Gold found during a dive is carried until you return
   to town, where it is auto-deposited. Certain monsters can steal carried gold;
   you reclaim it if you win the fight, but lose it if the thief escapes. No trap
@@ -128,5 +129,13 @@ being silently discarded.
 - **Tank** is a new stance unique to this remake: unlike a passive guard, a tank
   keeps attacking (for reduced damage) while drawing the most aggro to protect the
   group.
+- **Player melee uses monster defense.** The original's player-melee path
+  effectively ignored the monster's defense; here its defense affects your
+  chance to hit and your damage.
+- **No aging.** Age-related effects are repurposed: the original Age monster
+  ability now causes temporary CON drain, while Sanctuary can consume carried
+  gold and, if that is insufficient, randomly selected unequipped items instead
+  of aging its caster. If eligible possessions cannot cover the cost, the cast
+  fails without consuming them.
 
 [Back to Help index](index.md)

@@ -7,7 +7,7 @@ the original.
 
 > **New here? Start with the [Quickstart](quickstart.md).**
 
-Every page below is organized the same way:
+Most screen guides include:
 
 - **How to play** — practical, spoiler-light guidance for that screen.
 - **Differences from the original** — what changed in this remake, so returning

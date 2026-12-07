@@ -21,12 +21,16 @@ their own hero. It's an optional, local two-player mode unique to this remake.
   party**: use the town name dropdown (**Y / Triangle**) or the saved ally's
   dungeon menu. The outgoing character becomes AI-controlled. Each actor keeps
   their own progression, inventory, equipment, and bank.
-- Both heroes explore the dungeon together. You'll keep each other alive, combine
-  your spells and abilities, and split the workload of fighting and looting.
-- **You stay on the same floor.** The game keeps both players together across
-  level changes, so you can't get stranded on different floors. Staircases and
+- Both heroes explore the same dungeon and can stay together or split up across
+  rooms. You'll keep each other alive, combine your spells and abilities, and
+  split the workload of fighting and looting.
+- **While both heroes are alive, you stay on the same floor.** Staircases and
   deliberate chutes work when you're in the same room and move both of you
-  together.
+  together. If one hero is downed, the survivor can travel alone and leave them
+  on another floor.
+- **Death and revival.** A fallen hero may be revived in the dungeon; otherwise
+  the survivor can return to town for their revival. If both heroes fall, both
+  return to town.
 - **Helpful spells reach your partner.** Beneficial party spells can target the
   other player; healing, cure, and raise spells can also target companions when
   the spell allows it.
@@ -42,9 +46,10 @@ their own hero. It's an optional, local two-player mode unique to this remake.
   encounters do not pay the other room's party. Town sales use the shared town
   party: generated-ally expenses are deducted before proceeds are divided among
   real characters' own banks.
-- Some special tiles (teleporters and chutes) behave differently when you're apart,
-  to keep you on the same floor — chutes become same-floor falls, and teleporters
-  stay on your current floor instead of separating you across levels.
+- While both heroes are alive, some special tiles (teleporters and chutes) behave
+  differently when you're apart, to keep you on the same floor — chutes become
+  same-floor falls, and teleporters stay on your current floor instead of
+  separating you across levels.
 
 **Tips:**
 
@@ -59,19 +64,18 @@ their own hero. It's an optional, local two-player mode unique to this remake.
 - **Co-op is entirely new.** The original game was strictly single-player. Local
   two-player couch co-op is a remake-only feature, so its rules have no
   original-game equivalent:
-  - the two of you are kept on the **same floor**, with teleporters and chutes
-    adjusted so neither player is sent to a different level;
+  - while both heroes are alive, the two of you are kept on the **same floor**,
+    with teleporters and chutes adjusted so neither player is sent to a different
+    level; a sole survivor can travel independently;
   - **beneficial spells can target the other player**, and healing/cure/raise
     spells can target companions when the spell allows it;
   - town **Exchange** supports eligible items and bank gold between real members
     of either party, and is also available within a solo saved-character party;
-  - **monsters pick which of you to attack based on your current action, not your
-    position in the party.** The original weighted targeting by marching-order
-    position; here each player's stance this round sets how much monster attention
-    they draw — Tank pulls the most, then Attack, then opening a chest, then
-    casting or using an item, with Defend drawing the least. This lets you
-    deliberately steer hits onto a sturdier hero and treats both players
-    symmetrically;
+  - **monster targeting responds to each living character's action, not marching
+    order.** The original weighted targets by party position; here Tank draws the
+    most attention, then Attack, opening a chest, casting or using an item, and
+    Defend draws the least. Players can use this to steer attacks toward a
+    sturdier hero, while AI character allies also remain valid targets;
   - each player keeps their own independent character save — co-op is a runtime
     pairing, not a merged party.
 - Floor-together restrictions and two-player input ownership apply only in

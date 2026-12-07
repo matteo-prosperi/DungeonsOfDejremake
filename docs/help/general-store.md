@@ -15,6 +15,9 @@ The store offers four main services:
 - **Sell.** Offload loot you don't need. Lists, offers, and sale receipts show
   the **gross store price**, lower than the purchase price. This is not
   necessarily the amount credited to the seller personally; see sharing below.
+  An eligible, unchanged purchase can instead be **returned** by its buyer
+  during the same visit for the amount paid, credited to their own bank without
+  a party split or ally expense.
 - **Identify.** Items found in the dungeon often show up as unknown. Each paid
   identification improves an item by one step; repeat it until the item is
   completely identified before you can safely equip it.
@@ -59,7 +62,10 @@ directly between real party members, use
   charged item that wasn't full simply removed it — it never came back on the
   shelf. Here it's restocked instead, and (like all shop stock) it reappears
   fully charged, so you can buy it back.
-- **A last look at cursed goods.** When a cursed item is sold to the store it stays
-  visible for one inspection before it's purged from stock.
+- **Temporary buyback.** Sold cursed items and certain otherwise unstocked goods
+  can remain available to inspect or buy back until you leave the store, subject
+  to stock limits. Unsold temporary goods and cursed stock are then removed.
+- **Same-visit returns.** Eligible unchanged purchases can be returned for the
+  original price during the same visit; the original used normal sale prices.
 
 [Back to Help index](index.md)
