@@ -7,6 +7,13 @@ project uses git-height–based versioning (clean `0.1.x` releases on `main`).
 
 [Back to Help index](index.md)
 
+## [0.1.120] — 2026-12-07
+
+### Fixed
+- Selection popups, such as the Town ally selector and the Spells menu, no
+  longer shrink to two visible rows when the list is long. They now use the
+  available screen height, then scroll, and resize if the window changes.
+
 ## [0.1.118] — 2026-12-04
 
 A consistent Ironbound interface, Field Journal details, handwritten headings,
