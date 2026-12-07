@@ -7,7 +7,7 @@ project uses git-height–based versioning (clean `0.1.x` releases on `main`).
 
 [Back to Help index](index.md)
 
-## [0.1.120] — 2026-12-07
+## [0.1.121] — 2026-12-07
 
 ### Fixed
 - Selection popups, such as the Town ally selector and the Spells menu, no
