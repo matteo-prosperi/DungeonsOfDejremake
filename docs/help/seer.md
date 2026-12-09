@@ -19,7 +19,9 @@ The Seer offers two searches:
 Every accepted, affordable consultation records or refreshes a **prediction**
 for that monster or item, even if the reading fails or gives only a hint. The
 target becomes **more likely to appear or drop** when eligible, until the
-predicted monster shows up or the predicted item is collected.
+predicted monster shows up or the predicted item is collected. You can turn this
+off with the **Seer boosts monster and item chances** setting; the Seer then
+only gives information and charges the original fees.
 
 The Seer's fee rises steeply with the target monster's level or the item floor,
 so searches are a meaningful gold sink — best used when you're hunting a specific
@@ -27,12 +29,13 @@ drop or a quest target rather than as a routine purchase.
 
 ## Differences from the original
 
-- **Predictions actually change your luck.** In the original, the Seer only gave
-  information — it never affected what spawned or dropped. Here, an accepted
+- **Predictions actually change your luck (optional).** In the original, the Seer only gave
+  information — it never affected what spawned or dropped. Here, by default, an accepted
   consultation **boosts the spawn chance of that monster or the drop chance of
   that item**, making the Seer a practical tool for targeting specific rewards.
-- **Reworked fee.** The cost to consult the Seer uses a different formula than the
-  original, scaling with the queried monster level or item floor.
+- **Reworked fee (optional).** With boosts on, the cost to consult the Seer uses a different formula than the
+  original, scaling with the queried monster level or item floor. Turning boosts
+  off restores the original fees.
 - **Map-based monster location.** The original reported an approximate numeric
   row and column. The remake gives the level and marks the reported square on an
   explored map, without revealing unknown terrain.

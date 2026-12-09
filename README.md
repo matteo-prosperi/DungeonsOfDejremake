@@ -142,16 +142,18 @@ deliberately changing some rules and modernizing the structure of play:
   to town; if both heroes fall, both return to town. Penalties still apply.
 - **Configurable stat-drain recovery.** By default, drained stats are restored
   in town for a fee. The optional **Don't restore drained stats in town**
-  setting keeps that drain until you recover the points with stat-boosting items
-  or turn the setting off and return to town.
+  setting keeps that drain, and any Constitution lost during resurrection,
+  until you recover the points with stat-boosting items or turn the setting off
+  and return to town.
 - **Guild quests are flexible.** Quests can be completed with any guild active.
 - **Combat and progression differ.** Maximum HP is deterministic rather than
   rolled on level-up, player melee accounts for monster defense, and
   character-cast healing and cures use the highest applicable teaching-guild
   spell level. See the [Dungeon](docs/help/dungeon.md) and
   [Guild Hall](docs/help/guild-hall.md) guides.
-- **The Seer influences encounters.** An accepted consultation can boost the
+- **The Seer influences encounters (optional).** By default, an accepted consultation can boost the
   odds of a chosen monster or item, even if the reading finds no location.
+  A setting restores the original informational-only Seer and fees.
   See the [Seer](docs/help/seer.md).
 - **Reimagined presentation.** A 2D top-down map with paperdoll monster art,
   rather than the original's 3D first-person corridors.

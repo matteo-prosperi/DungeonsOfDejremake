@@ -54,13 +54,21 @@ You can adjust:
 - **Don't restore drained stats in town.** Off by default: ordinary paid town
   restoration remains the normal rule. When enabled, player stat drain persists
   through town visits and death. Recover the points with stat-boosting items,
-  or disable the setting and return to town. This is separate from ordinary
-  death's CON-loss fee.
+  or disable the setting and return to town. A Constitution point lost during
+  resurrection is also kept, as in the original (never below your race's
+  minimum), instead of being restored for a fee.
 - **Use library knowledge to filter available spells.** Off by default. Use
   perceived Library knowledge to hide spells believed incompatible with a
   monster's type or known immunities. Identification can be mistaken, so this
   is not perfect knowledge. Ordinary no-effect checks still operate with the
   option off.
+- **Seer boosts monster and item chances.** On by default. Seer consultations
+  make the predicted monster or item more likely to appear and use the remake's
+  fees. When off, the Seer is informational only and charges the original fees;
+  existing predictions pause until you turn the option back on.
+- **Teleport map picker.** On by default. Choose Teleport and Displacement
+  destinations on a map. When off, you always enter relative coordinates
+  (right, forward and down) as in the original game.
 
 ### Controls at a glance
 

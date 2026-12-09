@@ -72,7 +72,8 @@ normal exit flush. See [saving and checkpoints](settings.md#saving-and-checkpoin
   restored when you re-enter town, for a price; your guild covers any shortfall.
   Enabling **Don't restore drained stats in town** keeps that drain through town
   visits and death. Recover it with stat-boosting items, or disable the option
-  and return to town. Ordinary death's separate possible CON-loss charge remains
-  a fee rather than a permanent reduction of base CON.
+  and return to town. With the option off, ordinary death's possible CON loss is
+  a fee rather than a permanent reduction; with it on, you lose the point as in
+  the original (never below your race's minimum).
 
 [Back to Help index](index.md)
