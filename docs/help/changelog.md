@@ -7,6 +7,28 @@ project uses git-height–based versioning (clean `0.1.x` releases on `main`).
 
 [Back to Help index](index.md)
 
+## [0.1.126] — 2026-12-08
+
+### Added
+- **Seer boosts monster and item chances** is on by default. Turn it off to
+  use the original game's Seer prices and get information without changing
+  encounter or drop chances. Existing predictions pause until it is on again.
+- **Teleport map picker** is on by default. Turn it off to use the relative
+  coordinate prompt for Teleport and Displacement, including casts from items
+  and allies.
+
+### Changed
+- **Don't restore drained stats in town** now also applies to the Constitution
+  loss roll on resurrection. If the roll triggers, you lose one point down to
+  your race's minimum instead of being charged for a Tome of Endurance.
+  Ordinary town resurrection still succeeds automatically.
+- Refreshed the README screenshots and updated the player guides for hired
+  allies, co-op, combat, and Settings.
+
+### Fixed
+- Double-tapping or double-clicking the Teleport or Displacement map now only
+  selects a tile. Use **Cast** to confirm the destination.
+
 ## [0.1.121] — 2026-12-07
 
 ### Fixed
