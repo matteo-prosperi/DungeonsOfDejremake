@@ -7,6 +7,28 @@ project uses git-height–based versioning (clean `0.1.x` releases on `main`).
 
 [Back to Help index](index.md)
 
+## [0.1.127] — 2026-12-10
+
+### Added
+- **Recharge** in the General Store for partially used or empty rechargeable
+  equipment, including equipped items. The displayed cost is the after-sale
+  buyback price minus the full sell price, with no party expenses, split or
+  payments to allies. The item and its equipment slot are preserved.
+- Defeating the complete Asmodeus encounter now shows the missing victory
+  epilogue and records the participating characters in the dungeon message log,
+  with appropriate solo and party wording.
+
+### Fixed
+- Asmodeus loot now uses its dedicated treasure-pile image instead of an
+  ordinary chest.
+- Magic-resistant monster companions now take no damage from monster spells.
+- Player and hired-ally melee streaks now follow the original rule: only a
+  kill allows another swing. A miss or non-lethal hit ends that actor's streak;
+  charmed-monster attack rules are unchanged.
+- Spending the last charge of rechargeable equipment, such as a Cap of Death
+  or Ring of Death, no longer destroys or unequips it. Consumable items are
+  still used up normally.
+
 ## [0.1.126] — 2026-12-08
 
 ### Added
