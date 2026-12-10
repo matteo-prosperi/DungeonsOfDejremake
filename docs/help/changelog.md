@@ -7,7 +7,7 @@ project uses git-height–based versioning (clean `0.1.x` releases on `main`).
 
 [Back to Help index](index.md)
 
-## [0.1.127] — 2026-12-10
+## [0.1.128] — 2026-12-10
 
 ### Added
 - **Recharge** in the General Store for partially used or empty rechargeable
