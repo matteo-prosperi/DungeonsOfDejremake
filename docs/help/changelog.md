@@ -7,6 +7,25 @@ project uses git-height–based versioning (clean `0.1.x` releases on `main`).
 
 [Back to Help index](index.md)
 
+## [0.1.133] — 2026-12-11
+
+### Added
+- A **Quick Actions** tab in the character panel shows and lets you edit all ten
+  quick-action slots. The picker groups spells and items under section headers
+  and shows their icons both in the picker and in the slots.
+- Prepare an attack, tank stance, defense, or offensive quick action before
+  entering combat. The HUD marks the prepared action, which repeats in the next
+  fight while it remains usable or until you choose a different action.
+- Spell details now show character-specific damage, healing, protection, and
+  kill or charm subdual rolls. Identified spell items show the corresponding
+  preview at the item's cast level.
+- **Enable charm prompts** in Gameplay Settings is off by default and appears
+  when the Library Knowledge spell filter is enabled. Characters who know a
+  recruitment spell then get their own HUD switch beside the level label. A
+  prompt can offer a charm that will capture at least one fully known monster.
+  Accepting against a peaceful group starts combat and casts the charm once;
+  skipping leaves the group peaceful.
+
 ## [0.1.128] — 2026-12-10
 
 ### Added
