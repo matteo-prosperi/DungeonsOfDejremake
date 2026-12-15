@@ -7,6 +7,21 @@ project uses git-height–based versioning (clean `0.1.x` releases on `main`).
 
 [Back to Help index](index.md)
 
+## [0.1.134] — 2026-12-15
+
+### Changed
+- Every Settings switch has an explanation directly beneath it. The Library
+  Knowledge explanation stays above **Enable charm prompts**, and the charm
+  switch and its explanation are hidden together when Library Knowledge is off.
+- **Touch Mode** defaults to **Auto** on all devices for new players.
+  **Movement** still defaults to **Absolute**. Saved choices are unchanged.
+
+### Fixed
+- Ethereal Portal, Teleport, and Displacement now reveal the landing cell's
+  walls immediately and apply the same cell-entry effects as walking.
+  Casting Ethereal Portal from a quick-action slot also checks for encounters
+  at the destination.
+
 ## [0.1.133] — 2026-12-11
 
 ### Added
