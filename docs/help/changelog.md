@@ -7,7 +7,7 @@ project uses git-height–based versioning (clean `0.1.x` releases on `main`).
 
 [Back to Help index](index.md)
 
-## [0.1.134] — 2026-12-15
+## [0.1.135] — 2026-12-15
 
 ### Changed
 - Every Settings switch has an explanation directly beneath it. The Library
